@@ -38,5 +38,9 @@ if command -v sha256sum >/dev/null 2>&1; then
 else
   (cd "$OUT" && shasum -a 256 PokemonCenter.AppImage > SHA256SUMS)
 fi
-tar -C "$ROOT/release" -czf "$ROOT/release/PokemonCenter-$VERSION-steamdeck.tar.gz" "$(basename "$OUT")"
+# COPYFILE_DISABLE: no macOS ._ metadata files in the archive.
+COPYFILE_DISABLE=1 tar -C "$ROOT/release" -czf "$ROOT/release/PokemonCenter-$VERSION-steamdeck.tar.gz" "$(basename "$OUT")"
+# Stable name for GitHub releases (the README links to releases/latest/download/PokemonCenter-steamdeck.tar.gz).
+cp "$ROOT/release/PokemonCenter-$VERSION-steamdeck.tar.gz" "$ROOT/release/PokemonCenter-steamdeck.tar.gz"
 echo "Release ready: $ROOT/release/PokemonCenter-$VERSION-steamdeck.tar.gz"
+echo "Publish: gh release create v$VERSION \"$ROOT/release/PokemonCenter-steamdeck.tar.gz\""
