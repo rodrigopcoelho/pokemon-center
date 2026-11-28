@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Pokémon Center
+GenericName=Pokémon game library and Pokédex
+Comment=Your Pokémon games, saves, Pokédex, Vault and transfers
+Exec="@EXEC@"
+Path=@WORKDIR@
+Icon=com.pokemoncenter.app
+Terminal=false
+Categories=Game;
+Keywords=Pokemon;Pokédex;RetroArch;Emulator;
+StartupNotify=true
+StartupWMClass=pokemon-center

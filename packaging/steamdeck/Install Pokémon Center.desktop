@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Install Pokémon Center
+Comment=Installs Pokémon Center for this user (no terminal needed)
+Exec=sh -c 'cd "$(dirname "$1")" && ./install.sh --no-steam && ./add-to-steam.sh' sh %k
+Icon=system-software-install
+Terminal=false

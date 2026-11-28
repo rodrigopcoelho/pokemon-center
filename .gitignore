@@ -1,0 +1,66 @@
+# ── Build output ─────────────────────────────────────────────
+node_modules/
+dist/
+src-tauri/target/
+src-tauri/gen/
+*.tsbuildinfo
+
+# ── Personal data: NEVER commit ──────────────────────────────
+# The app keeps all user data in ~/Documents/Pokemon Center/.
+# These patterns are a second line of defence in case files are copied here.
+Pokemon Center/
+# ROMs
+*.gb
+*.gbc
+*.gba
+*.nds
+*.3ds
+*.cia
+*.cci
+*.cxi
+*.nsp
+*.xci
+*.zip
+*.7z
+# Saves and save states
+*.sav
+*.srm
+*.dsv
+*.state
+*.state[0-9]*
+*.sa1
+*.sgm
+# Pokémon files
+*.pk[1-9]
+*.pkm
+*.pb7
+*.pa8
+*.pk3
+# Databases / backups
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+backups/
+# Credentials / local config
+.env
+.env.*
+!.env.example
+credentials*.json
+settings.local.json
+.claude/settings.local.json
+
+# ── Editors / OS ─────────────────────────────────────────────
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+
+# Browser-preview fixtures generated from a local library
+src/dev/fixtures.json
+
+# Release artifacts (built by scripts/build-steamdeck-release.sh)
+release/
